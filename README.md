@@ -1,20 +1,45 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Tanmay's 3D Portfolio
 
-# Run and deploy your AI Studio app
+An interactive 3D developer portfolio built with **React**, **TypeScript**, **Three.js**, **React Three Fiber**, and **Vite**, featuring scroll-driven animations and a 3D scene overlay.
 
-This contains everything you need to run your app locally.
+## Project Structure
 
-View your app in AI Studio: https://ai.studio/apps/drive/1kAldQbZ_IWjL7n2xGMYrZGZbZMckwCAR
+```text
+portfolio-tanmay-1/
+├── components/
+│   ├── Experience.tsx   # Three.js / React Three Fiber 3D scene
+│   └── Overlay.tsx      # HTML content overlay synced with scroll
+├── App.tsx              # Root app composition
+├── constants.ts         # Portfolio content & configuration
+├── types.ts             # Shared TypeScript types
+├── index.html
+├── index.tsx
+├── vite.config.ts
+└── package.json
+```
 
-## Run Locally
+## Getting Started
 
-**Prerequisites:**  Node.js
+### Prerequisites
 
+- Node.js (v18+ recommended)
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+### Build for Production
+
+```bash
+npm run build
+npm run preview
+```
+
+## Tech Stack
+
+- **React 19**, **TypeScript 5.8**, **Vite 6**
+- **Three.js**, **@react-three/fiber**, **@react-three/drei**
+- **Lucide Icons**
